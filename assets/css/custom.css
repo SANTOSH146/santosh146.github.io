@@ -1,0 +1,147 @@
+/* Additions for Santosh's content, built on the Drew Hays template tokens */
+
+.service-card .card-icon ion-icon {
+  font-size: 6.4rem;
+  color: var(--text-white);
+  --ionicon-stroke-width: 24px;
+  display: block;
+}
+
+.service-card:focus-visible { outline: 1px solid var(--border-light-gray); outline-offset: -6px; }
+
+.skill-groups { margin-block-start: 10px; }
+
+.skill-groups li {
+  padding-block: 16px;
+  border-block-end: 1px solid var(--border-eerie-black);
+}
+
+.skill-groups .span {
+  display: block;
+  font-family: var(--fontFamily-recoleta);
+  font-weight: var(--weight-medium);
+  color: var(--text-white);
+  font-size: var(--fontSize-6);
+  margin-block-end: 6px;
+}
+
+.skill-groups p { color: var(--text-light-gray); }
+
+.exp-card {
+  border: 1px solid var(--border-eerie-black);
+  padding: 30px;
+}
+
+.exp-card .h4 { margin-block: 8px 4px; }
+
+.exp-role {
+  color: var(--text-white);
+  margin-block-end: 18px;
+}
+
+.exp-list li {
+  position: relative;
+  padding-inline-start: 22px;
+  margin-block-end: 12px;
+  line-height: 1.6;
+}
+
+.exp-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  width: 10px;
+  height: 1px;
+  background-color: var(--bg-white);
+}
+
+.edu-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  border: 1px solid var(--border-eerie-black);
+  padding: 40px 30px;
+}
+
+.edu-card .h4 { margin-block: 8px 12px; }
+
+.edu-score { text-align: center; }
+
+.edu-score .title {
+  display: block;
+  font-size: 7rem;
+  line-height: 1;
+  color: var(--text-white);
+  background-image: var(--gradient-2);
+  padding: 20px 30px;
+}
+
+.project-card .card-desc {
+  max-width: 60ch;
+  margin: 14px auto 0;
+  line-height: 1.7;
+}
+
+.slider-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-block-start: 30px;
+}
+
+.slider-controls .btn { min-width: 50px; justify-content: center; }
+
+.avail-card {
+  border: 1px solid var(--border-eerie-black);
+  background-image: var(--gradient-2);
+  padding: 40px 30px;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.avail-card .title { color: var(--text-white); }
+
+.avail-card .btn { max-width: max-content; }
+
+.contact-item a.title,
+.contact-item address.title { display: block; color: var(--text-light-gray); overflow-wrap: anywhere; }
+
+.contact-item a.title:hover { color: var(--text-white); }
+
+.item-icon.icon-round {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: var(--radius-circle);
+  border: 1px solid var(--border-light-gray);
+  display: grid;
+  place-items: center;
+  color: var(--text-white);
+  font-size: 2.2rem;
+}
+
+.form-note {
+  margin-block-start: 16px;
+  font-size: var(--fontSize-10);
+}
+
+.list-title {
+  font-size: var(--fontSize-10);
+  color: var(--text-light-gray);
+}
+
+@media (min-width: 992px) {
+  [data-tab-content="experience"] .grid-list { grid-template-columns: 1.3fr 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+.hero { overflow-x: clip; }
